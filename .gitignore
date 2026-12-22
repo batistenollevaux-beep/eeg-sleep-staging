@@ -1,0 +1,6 @@
+*.csv
+*.pt
+*.pkl
+data/
+.ipynb_checkpoints/
+.DS_Store
